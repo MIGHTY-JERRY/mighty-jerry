@@ -1,10 +1,10 @@
 # Hello, I'm Jashan! 👋
 
-I am a 15-year-old student and developer based in Mandi Gobindgarh, India. I am passionate about building AI-powered tools.
+I am a 15-year-old student who is interested in vibe coding , based in Mandi Gobindgarh, India. I am passionate about building AI-powered tools.
 
 ### 🚀 About Me
 * **Name:** Jashan Singh
-* **Focus:** AI Development, Linux systems, and Open-Source Intelligence (OSINT).
+* **Focus:** making projects i love !
 * **Current Project:** [NOVA AI](https://mighty-jerry.github.io/Nova-Unrestricted-Ai/) - An unrestricted AI assistant interface.
 
 ### 🛠️ What I'm working on
